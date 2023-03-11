@@ -1,2 +1,2 @@
 
-  aplay -D sysdefault ~/acorn/testing/codec/test.wav
+    aplay -D sysdefault ~/acorn/testing/codec/test.wav
