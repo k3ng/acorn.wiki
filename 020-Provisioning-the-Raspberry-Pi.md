@@ -2,7 +2,7 @@ In order to prepare your Raspberry Pi for the Acorn hardware and software, you w
 
 Note that when file need to be edited, you can use the nano editor with `sudo nano`.  You can also use vi, but if you use vi you know that already :-D
 
-1.Install the following packages using apt:
+1. Install the following packages using apt:
 
     apt install arduino avrdude and avrdude-docs arduino-mk libasound2-dev libfftw3-dev crony
 
