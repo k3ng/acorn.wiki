@@ -12,23 +12,23 @@ Add this line in /etc/rc.local before exit 0:
 
 In /usr/share/arduino/hardware/tools/avrdude.conf uncomment this section:
 
-programmer
+    programmer
 
-   id    = "linuxgpio";
+    id    = "linuxgpio";
 
-   desc  = "Use the Linux sysfs interface to bitbang GPIO lines";
+    desc  = "Use the Linux sysfs interface to bitbang GPIO lines";
    
-   type  = "linuxgpio";
+    type  = "linuxgpio";
 
-   reset = 4;
+    reset = 4;
 
-   sck   = 11;
+    sck   = 11;
 
-   mosi  = 10;
+    mosi  = 10;
 
-   miso  = 9;
+    miso  = 9;
 
-;
+    ;
 
 
 Disable serial console on GPIO serial in /boot/cmdline.txt.  Find the following text and remove it:
@@ -38,12 +38,12 @@ Disable serial console on GPIO serial in /boot/cmdline.txt.  Find the following 
 
 In /boot/config.txt make these changes:
 
-  #dtparam=audio=on
-  dtparam=i2c_arm=on
-  dtparam=i2s=on
-  enable_uart=1
-  dtoverlay=audioinjector-wm8731-audio
-  dtoverlay=i2s-mmap
+    #dtparam=audio=on
+    dtparam=i2c_arm=on
+    dtparam=i2s=on
+    enable_uart=1
+    dtoverlay=audioinjector-wm8731-audio
+    dtoverlay=i2s-mmap
 
 When all this is completed, reboot:
 
