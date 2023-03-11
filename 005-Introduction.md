@@ -17,4 +17,4 @@
 - Modular design with core control and SDR functionality in one software component and GUI functions in another component.  This will allow "headless" operation and easy development of alternative GUIs.  IP socket based API between GUI and core.
 - Ethernet and USB ports, as provided by the Pi, and of course the entire Pi ecosystem of hardware and enhancements available
 - Beyond the DDS, AVR, and audio codec chips, use all discrete commonly-available components to avoid supply chain and unobtanium parts issues in the future.
--"Human readable" core API communications and Pi/AVR communications
+- "Human readable" core API communications and Pi/AVR communications
