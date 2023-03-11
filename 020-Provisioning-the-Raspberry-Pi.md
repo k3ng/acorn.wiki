@@ -2,19 +2,19 @@ In order to prepare your Raspberry Pi for the Acorn hardware and software, you w
 
 Note that when file need to be edited, you can use the nano editor with `sudo nano`.  You can also use vi, but if you use vi you know that already :-D
 
-Install the following packages using apt:
+1.  Install the following packages using apt:
 
     apt install arduino avrdude and avrdude-docs arduino-mk libasound2-dev libfftw3-dev crony
 
-Also install these packages.  Some of these may not be required.
+2.  Also install these packages.  Some of these may not be required. (TODO: verify whether these are needed)
 
     apt install libpulse-dev libsox-fmt-pulse libpulsedsp lxplug-volumepulse pulse-module-gsettings
 
-Add this line in /etc/rc.local before exit 0:
+3.  Add this line in /etc/rc.local before exit 0:
 
     modprobe snd-aloop enable=1,1,1 index=1,2,3
 
-In /usr/share/arduino/hardware/tools/avrdude.conf uncomment this section:
+4.  In /usr/share/arduino/hardware/tools/avrdude.conf uncomment this section:
 
     programmer
       id    = "linuxgpio";
@@ -27,12 +27,12 @@ In /usr/share/arduino/hardware/tools/avrdude.conf uncomment this section:
       ;
 
 
-Disable serial console on GPIO serial in /boot/cmdline.txt.  Find the following text and remove it:
+5.  Disable serial console on GPIO serial in /boot/cmdline.txt.  Find the following text and remove it:
 
     console=serial0,115200
 
 
-In /boot/config.txt make these changes:
+6.  In /boot/config.txt make these changes:
 
     #dtparam=audio=on
     dtparam=i2c_arm=on
@@ -41,6 +41,8 @@ In /boot/config.txt make these changes:
     dtoverlay=audioinjector-wm8731-audio
     dtoverlay=i2s-mmap
 
-When all this is completed, reboot:
+7.  When all this is completed, reboot:
 
     sudo reboot
+
+Proceed to the Software Installation section.
