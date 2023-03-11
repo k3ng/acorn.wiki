@@ -1,6 +1,6 @@
 In order to prepare your Raspberry Pi for the Acorn hardware and software, you will need to complete the steps below.
 
-Note that when file need to be edited, you can use the nano editor with `sudo nano`.  You can also use vi, but if you use vi you know that already :-D
+Note that when file need to be edited, you can use the nano editor with `sudo nano`.  You can also use `vi`, but if you regularly use vi you know that already :-D
 
 Install the following packages using apt:
 
