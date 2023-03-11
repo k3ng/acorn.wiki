@@ -10,9 +10,9 @@ The project is in a pre-alpha state.
 
 ### Hardware Status
 
-The digital portion of the radio is in design.
+The digital portion of the radio is in design.  The WM8731 which was used by the sBitx has been replaced by an [IQAudio Codec Zero](https://www.sparkfun.com/products/17740) for development.  I had too many problems try to get the WM8731 to work consistently and reliably.  The intention is to make the code work with several codecs to give the user a choice based on cost and availablity.
 
-The RF design has not been started yet.
+The RF design has not been started yet.  For development purposes a basic receiver and transmitter chain will be developed and posted.
 
 [Current Schematics](https://github.com/k3ng/acorn/tree/main/hardware/schematics).
 
