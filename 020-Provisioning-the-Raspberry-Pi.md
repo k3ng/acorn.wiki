@@ -45,4 +45,4 @@ When all this is completed, reboot:
 
     sudo reboot
 
-Proceed to the Software Installation section.
+Proceed to the [Software Installation](https://github.com/k3ng/acorn/wiki/025-Software-Installation) section.
