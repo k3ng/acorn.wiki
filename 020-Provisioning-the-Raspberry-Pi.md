@@ -1,0 +1,47 @@
+Install the following packages using apt:
+
+`apt install arduino avrdude and avrdude-docs arduino-mk libasound2-dev libfftw3-dev crony`
+
+Also install these packages.  Some of these may not be required.
+``
+
+Add this line in /etc/rc.local before exit 0:
+
+`modprobe snd-aloop enable=1,1,1 index=1,2,3`
+
+
+
+In /usr/share/arduino/hardware/tools/avrdude.conf uncomment this section:
+
+`programmer`
+  `id    = "linuxgpio";`
+  `desc  = "Use the Linux sysfs interface to bitbang GPIO lines";`
+  `type  = "linuxgpio";`
+  `reset = 4;`
+  `sck   = 11;`
+  `mosi  = 10;`
+  `miso  = 9;`
+`;`
+
+
+# disable serial console on GPIO serial:
+
+sudo nano /boot/cmdline.txt
+
+Find the following text and remove it:
+
+console=serial0,115200
+
+
+# /boot/config.txt:
+
+#dtparam=audio=on
+dtparam=i2c_arm=on
+dtparam=i2s=on
+enable_uart=1
+dtoverlay=audioinjector-wm8731-audio
+dtoverlay=i2s-mmap
+
+
+
+sudo reboot
