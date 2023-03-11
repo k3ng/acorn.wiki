@@ -1,4 +1,4 @@
-#Basic Operation
+# Basic Operation
 
 There are two main software components, the server and the client.  The server does not have a graphical component.  It can be run in a terminal window as so:
 
