@@ -14,7 +14,9 @@ Add this line in /etc/rc.local before exit 0:
 In /usr/share/arduino/hardware/tools/avrdude.conf uncomment this section:
 
 `programmer
+
   id    = "linuxgpio";
+
   desc  = "Use the Linux sysfs interface to bitbang GPIO lines";
   type  = "linuxgpio";
   reset = 4;
