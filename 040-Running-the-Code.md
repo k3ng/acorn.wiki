@@ -23,3 +23,5 @@ The debugging level can be from 0 (no debugging messages) to 255 (everything). D
 The debug level can also be hard-coded at compile time for both acorn-server and acorn-gtk-client by editing the acorn-server.h and acorn-gtk-client.h files, respectively.  Uncomment and edit the following line:
 
     #define HARDCODE_DEBUG_LEVEL 8
+
+Of course, [the GNU debugger](https://manpages.org/gdb) `gdb` can also be used. 
