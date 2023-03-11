@@ -2,19 +2,19 @@ In order to prepare your Raspberry Pi for the Acorn hardware and software, you w
 
 Note that when file need to be edited, you can use the nano editor with `sudo nano`.  You can also use vi, but if you use vi you know that already :-D
 
-1) Install the following packages using apt:
+Install the following packages using apt:
 
     apt install arduino avrdude and avrdude-docs arduino-mk libasound2-dev libfftw3-dev crony
 
-2.  Also install these packages.  Some of these may not be required. (TODO: verify whether these are needed)
+Also install these packages.  Some of these may not be required. (TODO: verify whether these are needed)
 
     apt install libpulse-dev libsox-fmt-pulse libpulsedsp lxplug-volumepulse pulse-module-gsettings
 
-3.  Add this line in /etc/rc.local before exit 0:
+Add this line in /etc/rc.local before exit 0:
 
     modprobe snd-aloop enable=1,1,1 index=1,2,3
 
-4.  In /usr/share/arduino/hardware/tools/avrdude.conf uncomment this section:
+In /usr/share/arduino/hardware/tools/avrdude.conf uncomment this section:
 
     programmer
       id    = "linuxgpio";
@@ -27,12 +27,12 @@ Note that when file need to be edited, you can use the nano editor with `sudo na
       ;
 
 
-5.  Disable serial console on GPIO serial in /boot/cmdline.txt.  Find the following text and remove it:
+Disable serial console on GPIO serial in /boot/cmdline.txt.  Find the following text and remove it:
 
     console=serial0,115200
 
 
-6.  In /boot/config.txt make these changes:
+In /boot/config.txt make these changes:
 
     #dtparam=audio=on
     dtparam=i2c_arm=on
@@ -41,7 +41,7 @@ Note that when file need to be edited, you can use the nano editor with `sudo na
     dtoverlay=audioinjector-wm8731-audio
     dtoverlay=i2s-mmap
 
-7.  When all this is completed, reboot:
+When all this is completed, reboot:
 
     sudo reboot
 
