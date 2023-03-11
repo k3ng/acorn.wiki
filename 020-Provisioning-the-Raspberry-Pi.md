@@ -1,39 +1,39 @@
 Install the following packages using apt:
 
-`apt install arduino avrdude and avrdude-docs arduino-mk libasound2-dev libfftw3-dev crony`
+    apt install arduino avrdude and avrdude-docs arduino-mk libasound2-dev libfftw3-dev crony
 
 Also install these packages.  Some of these may not be required.
 
-`apt install libpulse-dev libsox-fmt-pulse libpulsedsp lxplug-volumepulse pulse-module-gsettings`
+    apt install libpulse-dev libsox-fmt-pulse libpulsedsp lxplug-volumepulse pulse-module-gsettings
 
 Add this line in /etc/rc.local before exit 0:
 
-`modprobe snd-aloop enable=1,1,1 index=1,2,3`
+    modprobe snd-aloop enable=1,1,1 index=1,2,3
 
 In /usr/share/arduino/hardware/tools/avrdude.conf uncomment this section:
 
     programmer
 
-    id    = "linuxgpio";
+      id    = "linuxgpio";
 
-    desc  = "Use the Linux sysfs interface to bitbang GPIO lines";
+      desc  = "Use the Linux sysfs interface to bitbang GPIO lines";
    
-    type  = "linuxgpio";
+      type  = "linuxgpio";
 
-    reset = 4;
+      reset = 4;
 
-    sck   = 11;
+      sck   = 11;
 
-    mosi  = 10;
+      mosi  = 10;
 
-    miso  = 9;
+      miso  = 9;
 
-    ;
+      ;
 
 
 Disable serial console on GPIO serial in /boot/cmdline.txt.  Find the following text and remove it:
 
-`console=serial0,115200`
+    console=serial0,115200
 
 
 In /boot/config.txt make these changes:
@@ -47,4 +47,4 @@ In /boot/config.txt make these changes:
 
 When all this is completed, reboot:
 
-`sudo reboot`
+    sudo reboot
