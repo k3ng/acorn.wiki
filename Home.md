@@ -14,6 +14,8 @@ The digital portion of the radio is in design.
 
 The RF design has not been started yet.
 
+[Current Schematics](https://github.com/k3ng/acorn/tree/main/hardware/schematics).
+
 ### Software Status
 
 The server core (acorn-server) is mostly functional as it was based on the core sBitx code.
