@@ -11,15 +11,15 @@ Add this line in /etc/rc.local before exit 0:
 
 In /usr/share/arduino/hardware/tools/avrdude.conf uncomment this section:
 
-programmer
-  id    = "linuxgpio";
-  desc  = "Use the Linux sysfs interface to bitbang GPIO lines";
-  type  = "linuxgpio";
-  reset = 4;
-  sck   = 11;
-  mosi  = 10;
-  miso  = 9;
-;
+`programmer`
+  `id    = "linuxgpio";`
+  `desc  = "Use the Linux sysfs interface to bitbang GPIO lines";`
+  `type  = "linuxgpio";`
+  `reset = 4;`
+  `sck   = 11;`
+  `mosi  = 10;`
+  `miso  = 9;`
+`;`
 
 
 Disable serial console on GPIO serial in /boot/cmdline.txt.  Find the following text and remove it:
