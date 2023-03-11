@@ -1,3 +1,7 @@
+In order to prepare your Raspberry Pi for the Acorn hardware and software, you will need to complete the steps below.
+
+Note that when file need to be edited, you can use the nano editor with `sudo nano`.  You can also use vi, but if you use vi you know that already :-D
+
 Install the following packages using apt:
 
     apt install arduino avrdude and avrdude-docs arduino-mk libasound2-dev libfftw3-dev crony
@@ -13,21 +17,13 @@ Add this line in /etc/rc.local before exit 0:
 In /usr/share/arduino/hardware/tools/avrdude.conf uncomment this section:
 
     programmer
-
       id    = "linuxgpio";
-
       desc  = "Use the Linux sysfs interface to bitbang GPIO lines";
-   
       type  = "linuxgpio";
-
       reset = 4;
-
       sck   = 11;
-
       mosi  = 10;
-
       miso  = 9;
-
       ;
 
 
