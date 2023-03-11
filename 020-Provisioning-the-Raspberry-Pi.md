@@ -3,6 +3,7 @@ Install the following packages using apt:
 `apt install arduino avrdude and avrdude-docs arduino-mk libasound2-dev libfftw3-dev crony`
 
 Also install these packages.  Some of these may not be required.
+
 `apt install libpulse-dev libsox-fmt-pulse libpulsedsp lxplug-volumepulse pulse-module-gsettings`
 
 Add this line in /etc/rc.local before exit 0:
@@ -11,8 +12,9 @@ Add this line in /etc/rc.local before exit 0:
 
 In /usr/share/arduino/hardware/tools/avrdude.conf uncomment this section:
 
-`programmer`
-  `id    = "linuxgpio";`
+`programmer
+
+   id    = "linuxgpio";`
   `desc  = "Use the Linux sysfs interface to bitbang GPIO lines";`
   `type  = "linuxgpio";`
   `reset = 4;`
