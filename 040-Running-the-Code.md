@@ -20,7 +20,7 @@ All the code has a significant amount of debugging messages that can be activate
 
 The debugging level can be from 0 (no debugging messages) to 255 (everything). Debug level 8 will give you most everything you would want to know.  Above that level the messaging can be like a firehose and impact application performance.
 
-The debug level can also be hard-coded at compile time for both acorn-server and acorn-gtk-client by editing the acorn-server.h and acorn-gtk-client.h files, respectively.  Uncomment and edit the following line:
+The debug level can also be hard-coded at compile time for both acorn-server and acorn-gtk-client by editing the `acorn-server.h` and `acorn-gtk-client.h` files, respectively.  Uncomment and edit the following line:
 
     #define HARDCODE_DEBUG_LEVEL 8
 
