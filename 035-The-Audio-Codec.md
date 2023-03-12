@@ -1,8 +1,53 @@
 # Operation
 
-# Testing
+The audio codec is the analog interface to the transmitter and receiver chains.  It receives audio from the demodulator and digitizes it, and perform the function in reverse to provide audio for the modulation in the transmitter.  The codec provides receive audio for the operator speaker / headphone, and a microphone input for phone operation.
 
-    aplay -D sysdefault ~/acorn/testing/codec/test.wav
+The sBitx upon which the Acorn is based uses a Wolfson WM8731 codec.  Initially this chip was tried in the design, but issues with stability and consistent operation were encountered.  The IQAudio Codec Zero was chosen as a development replacement as it was available at the time and satisfied the requirement of stereo audio capture.
+
+Support for other available codecs is planned so that the builder will have multiple codec choices.
+
+# Code
+
+The codec is selected at compile time in acorn-server.h by uncommenting one of these lines:
+
+    #define CODEC_WM8731
+    #define CODEC_IQAUDIO_CODEC_ZERO
+
+Settings for each codec are in sdr.h:
+
+    #if defined(CODEC_WM8731)
+      #define SOUND_THREAD_START_DEVICE "plughw:0,0"
+      #define AUDIO_CARD_NAME "hw:0"
+      #define AUDIO_CARD_ELEMENT_RX_VOL "Master"
+      #define AUDIO_CARD_ELEMENT_RX_GAIN "Capture"
+    #endif
+
+    #if defined(CODEC_IQAUDIO_CODEC_ZERO)
+      #define SOUND_THREAD_START_DEVICE "sysdefault"
+      #define AUDIO_CARD_NAME "sysdefault"
+      #define AUDIO_CARD_ELEMENT_RX_VOL "Headphone"
+      #define AUDIO_CARD_ELEMENT_RX_GAIN "Aux"
+    #endif 
+
+# Codec Testing
+
+ALSA ([Advanced Linux Sound Architecture](https://alsa-project.org/wiki/Main_Page)) is used to interface with the codec.  ALSA is quite a beast for the uninitiated.
+
+You can test the codec by playing a song:
+
+    sudo aplay -D sysdefault ~/acorn/testing/codec/test.wav
+
+To list codec devices, use these commands:
+
+    sudo aplay -l
+
+    sudo aplay -L
+
+Other useful utilities include `amixer` and 'alsamixer`.
+
+# Adding Support for Other Codecs
+
+TODO
 
 # The IQAudio Codec Zero
 
