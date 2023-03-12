@@ -43,7 +43,9 @@ To list codec devices, use these commands:
 
     sudo aplay -L
 
-Other useful utilities include `amixer` and 'alsamixer`.
+Other useful utilities include `amixer` and `alsamixer`.
+
+`/proc/asound` contains all information on all codecs in the system.
 
 # Adding Support for Other Codecs
 
