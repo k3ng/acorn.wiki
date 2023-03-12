@@ -16,8 +16,8 @@ Send a `p` (poll) command.  You should receive an identification string back.
 AVRs are connected to the Pi via the serial GPIO interface running at 115200 baud.  We call it the AVR Bus as AVR chips can be daisy-chained like so:
 
                       +-------------+       +-------------+       +-------------+
-            TX]------>|RX  AVR 1  TX|------>|RX  AVR 2  TX|------>|RX  AVR 3  TX|-----+
-   Pi serial          +-------------+       +-------------+       +-------------+     |
+            TX]------>|RX  AVR 1  TX|------>|RX  AVR 2  TX|------>|RX  AVR 3  TX|-----+ 
+    Pi serial         +-------------+       +-------------+       +-------------+     |
             RX]<----------------------------------------------------------------------+
 
 
