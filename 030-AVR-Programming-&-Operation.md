@@ -36,7 +36,7 @@ AVRs are connected to the Pi via the serial GPIO interface running at 115200 bau
 
   This allows the Pi to poll and discover whatever AVR units are on the bus.
 
-The "main unit" AVR provides CW keyer functionality and controls the DDS unit via I2C.  I2C control of the DSS is on the AVR rather than the Pi due to sound codec control taking over the I2C port.
+The "main unit" AVR provides CW keyer functionality, controls the DDS unit via I2C, and measures analog voltages such as forward and reflected power from the SWR bridge.  I2C control of the DSS is implemented on the AVR rather than the Pi due to sound codec control taking over the Pi I2C port.
 
 Additional AVRs will be added later to support other functions like an antenna tuner and I/O control pins for controlling antenna switches, rotators, amplifiers, etc.
 
