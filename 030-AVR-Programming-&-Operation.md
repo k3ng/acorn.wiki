@@ -38,6 +38,8 @@ AVRs are connected to the Pi via the serial GPIO interface running at 115200 bau
 
 The "main unit" AVR provides CW keyer functionality and controls the DDS unit via I2C.  I2C control of the DSS is on the AVR rather than the Pi due to sound codec control taking over the I2C port.
 
+Additional AVRs will be added later to support other functions like an antenna tuner and I/O control pins for controlling antenna switches, rotators, amplifiers, etc.
+
 # Code
 
 Code for the main unit AVR is in ~/acorn/avr-hardware/mainunit/mainunit.ino.
