@@ -14,6 +14,8 @@ Acorn-server can be manually controlled by telnet by running:
 
     telnet localhost 8888
 
+You can exit from telnet by entering `^]quit`.
+
 Commands as of this writing include:
 
 		  stat:tx=                                         // query tx status
