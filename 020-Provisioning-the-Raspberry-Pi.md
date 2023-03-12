@@ -4,11 +4,11 @@ Note that when file need to be edited, you can use the nano editor with `sudo na
 
 Install the following packages using apt:
 
-    apt install arduino avrdude and avrdude-docs arduino-mk libasound2-dev libfftw3-dev crony
+    sudo apt install arduino avrdude and avrdude-docs arduino-mk libasound2-dev libfftw3-dev crony
 
 Also install these packages.  Some of these may not be required. (TODO: verify whether these are needed)
 
-    apt install libpulse-dev libsox-fmt-pulse libpulsedsp lxplug-volumepulse pulse-module-gsettings
+    sudo apt install libpulse-dev libsox-fmt-pulse libpulsedsp lxplug-volumepulse pulse-module-gsettings
 
 Add this line in /etc/rc.local before exit 0:
 
