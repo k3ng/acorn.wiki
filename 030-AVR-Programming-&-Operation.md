@@ -11,6 +11,8 @@ Test the AVR chip:
 
 Send a `p` (poll) command.  You should receive an identification string back.
 
+Exit from screen by entering `CTRL-A k y`.
+
 # Theory of Operation
 
 AVRs are connected to the Pi via the serial GPIO interface running at 115200 baud.  We call it the AVR Bus as AVR chips can be daisy-chained like so:
