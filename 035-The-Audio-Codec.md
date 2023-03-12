@@ -47,6 +47,18 @@ Other useful utilities include `amixer` and `alsamixer`.
 
 `/proc/asound` contains all information on all codecs in the system.
 
+# Codec I/O to Hardware Mapping
+
+       Codec               Hardware
+    ------------    ----------------------------
+    Left Output  -> Operator Speaker / Headphone
+
+    Right Output -> Transmitter Modulator
+
+    Left Input   <- Receiver Demodulator
+
+    Right Input  <- Operator Microphone
+
 # Adding Support for Other Codecs
 
 TODO
