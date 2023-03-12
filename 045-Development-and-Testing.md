@@ -34,6 +34,6 @@ Commands as of this writing include:
 		  tx_compress=#
 		  fft start finish
 
-These commands are defined in sdr.c ( search for "int sdr_request(" )  Note that the commands are all going to be rewritten, so check the code for the current list of commands.
+These commands are defined in sdr.c ( search for `int sdr_request(` )  Note that the commands are all going to be rewritten, so check the code for the current list of commands.
 
 It should be noted that total control of the the SDR radio can be had without using acorn-gtk-client, and just issuing commands via telnet.
