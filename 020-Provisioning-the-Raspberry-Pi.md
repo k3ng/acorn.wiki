@@ -10,6 +10,8 @@ Also install these packages.  Some of these may not be required. (TODO: verify w
 
     sudo apt install libpulse-dev libsox-fmt-pulse libpulsedsp lxplug-volumepulse pulse-module-gsettings
 
+TODO: Does WiringPi need to be installed?
+
 Add this line in /etc/rc.local before exit 0:
 
     modprobe snd-aloop enable=1,1,1 index=1,2,3
