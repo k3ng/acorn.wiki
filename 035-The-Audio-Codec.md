@@ -31,7 +31,7 @@ Settings for each codec are in sdr.h:
 
 # Codec Testing
 
-ALSA ([Advanced Linux Sound Architecture](https://alsa-project.org/wiki/Main_Page)) is used to interface with the codec.  ALSA is quite a beast for the uninitiated.
+ALSA ([Advanced Linux Sound Architecture](https://alsa-project.org/wiki/Main_Page)) is used to interface with the codec.  ALSA is quite a beast for the uninitiated.  It's also a beast for the initiated.
 
 You can test the codec by playing a song:
 
@@ -195,6 +195,8 @@ The WM8731 Master Element:
       Front Right: Playback 102 [80%] [-19.00dB]
 
 This tells us the Aux element has a playback volume (pvolume) control with a setting range of 0 to 127.
+
+Refer to the amixer man page for more information on this useful utility.  (Code for this utility is here: https://github.com/bear24rw/alsa-utils/blob/master/amixer/amixer.c )
 
 # Codec I/O to Hardware Mapping
 
