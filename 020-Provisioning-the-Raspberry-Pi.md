@@ -45,7 +45,7 @@ In /boot/config.txt make these changes:
     dtparam=i2c_arm=on
     dtparam=i2s=on
     enable_uart=1
-    dtoverlay=audioinjector-wm8731-audio
+    #dtoverlay=audioinjector-wm8731-audio
     dtoverlay=i2s-mmap
 
 When all this is completed, reboot:
