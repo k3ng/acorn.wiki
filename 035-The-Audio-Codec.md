@@ -43,9 +43,126 @@ To list codec devices, use these commands:
 
     sudo aplay -L
 
+`/proc/asound` contains all information on all codecs in the system.
+
 Other useful utilities include `amixer` and `alsamixer`.
 
-`/proc/asound` contains all information on all codecs in the system.
+Using `amixer` you can discover what controls an audio device has.
+
+The IQAudio Codec Zero:
+
+    pi@echo:~/acorn $ amixer -c 0 scontrols|more
+
+    Simple mixer control 'Headphone',0
+    Simple mixer control 'Headphone Gain Ramping',0
+    Simple mixer control 'Headphone ZC',0
+    Simple mixer control 'Lineout',0
+    Simple mixer control 'Lineout Gain Ramping',0
+    Simple mixer control 'Mic 1',0
+    Simple mixer control 'Mic 1 Amp Source MUX',0
+    Simple mixer control 'Mic 2',0
+    Simple mixer control 'Mic 2 Amp Source MUX',0
+    Simple mixer control 'Aux',0
+    Simple mixer control 'Aux Gain Ramping',0
+    Simple mixer control 'Aux ZC',0
+    Simple mixer control 'Mixin Gain Ramping',0
+    Simple mixer control 'Mixin Left Aux Left',0
+    Simple mixer control 'Mixin Left Mic 1',0
+    Simple mixer control 'Mixin Left Mic 2',0
+    Simple mixer control 'Mixin Left Mixin Right',0
+    Simple mixer control 'Mixin PGA',0
+    Simple mixer control 'Mixin PGA ZC',0
+    Simple mixer control 'Mixin Right Aux Right',0
+    Simple mixer control 'Mixin Right Mic 1',0
+    Simple mixer control 'Mixin Right Mic 2',0
+    Simple mixer control 'Mixin Right Mixin Left',0
+    Simple mixer control 'Mixout Left Aux Left',0
+    Simple mixer control 'Mixout Left Aux Left Invert',0
+    Simple mixer control 'Mixout Left DAC Left',0
+    Simple mixer control 'Mixout Left Mixin Left',0
+    Simple mixer control 'Mixout Left Mixin Left Invert',0
+    Simple mixer control 'Mixout Left Mixin Right',0
+    Simple mixer control 'Mixout Left Mixin Right Invert',0
+    Simple mixer control 'Mixout Right Aux Right',0
+    Simple mixer control 'Mixout Right Aux Right Invert',0
+    Simple mixer control 'Mixout Right DAC Right',0
+    Simple mixer control 'Mixout Right Mixin Left',0
+    Simple mixer control 'Mixout Right Mixin Left Invert',0
+    Simple mixer control 'Mixout Right Mixin Right',0
+    Simple mixer control 'Mixout Right Mixin Right Invert',0
+    Simple mixer control 'ADC',0
+    Simple mixer control 'ADC Gain Ramping',0
+    Simple mixer control 'ADC HPF',0
+    Simple mixer control 'ADC HPF Cutoff',0
+    Simple mixer control 'ADC Voice Cutoff',0
+    Simple mixer control 'ADC Voice Mode',0
+    Simple mixer control 'ALC',0
+    Simple mixer control 'ALC Anticlip Level',0
+    Simple mixer control 'ALC Anticlip Mode',0
+    Simple mixer control 'ALC Attack Rate',0
+    Simple mixer control 'ALC Hold Time',0
+    Simple mixer control 'ALC Integ Attack Rate',0
+    Simple mixer control 'ALC Integ Release Rate',0
+    Simple mixer control 'ALC Max Analog Gain',0
+    Simple mixer control 'ALC Max Attenuation',0
+    Simple mixer control 'ALC Max Gain',0
+    Simple mixer control 'ALC Max Threshold',0
+    Simple mixer control 'ALC Min Analog Gain',0
+    Simple mixer control 'ALC Min Threshold',0
+    Simple mixer control 'ALC Noise Threshold',0
+    Simple mixer control 'ALC Release Rate',0
+    Simple mixer control 'AUX Jack',0
+    Simple mixer control 'DAC',0
+    Simple mixer control 'DAC EQ',0
+    Simple mixer control 'DAC EQ1',0
+    Simple mixer control 'DAC EQ2',0
+    Simple mixer control 'DAC EQ3',0
+    Simple mixer control 'DAC EQ4',0
+    Simple mixer control 'DAC EQ5',0
+    Simple mixer control 'DAC Gain Ramping',0
+    Simple mixer control 'DAC HPF',0
+    Simple mixer control 'DAC HPF Cutoff',0
+    Simple mixer control 'DAC Invert',0
+    Simple mixer control 'DAC Left Source MUX',0
+    Simple mixer control 'DAC Mono',0
+    Simple mixer control 'DAC NG',0
+    Simple mixer control 'DAC NG OFF Threshold',0
+    Simple mixer control 'DAC NG ON Threshold',0
+    Simple mixer control 'DAC NG Rampdown Rate',0
+    Simple mixer control 'DAC NG Rampup Rate',0
+    Simple mixer control 'DAC NG Setup Time',0
+    Simple mixer control 'DAC Right Source MUX',0
+    Simple mixer control 'DAC Soft Mute',0
+    Simple mixer control 'DAC Soft Mute Rate',0
+    Simple mixer control 'DAC Voice Cutoff',0
+    Simple mixer control 'DAC Voice Mode',0
+    Simple mixer control 'DAI Left Source MUX',0
+    Simple mixer control 'DAI Right Source MUX',0
+    Simple mixer control 'DMIC',0
+    Simple mixer control 'Gain Ramping Rate',0
+    Simple mixer control 'HP Jack',0
+    Simple mixer control 'MIC Jack',0
+    Simple mixer control 'Onboard MIC',0
+
+
+The WM8731:
+
+    pi@sbitx:~ $ amixer -c 0 scontrols|more
+
+    Simple mixer control 'Master',0
+    Simple mixer control 'Master Playback ZC',0
+    Simple mixer control 'Sidetone',0
+    Simple mixer control 'Line',0
+    Simple mixer control 'Mic',0
+    Simple mixer control 'Mic Boost',0
+    Simple mixer control 'Playback Deemphasis',0
+    Simple mixer control 'Capture',0
+    Simple mixer control 'ADC High Pass Filter',0
+    Simple mixer control 'Input Mux',0
+    Simple mixer control 'Output Mixer HiFi',0
+    Simple mixer control 'Output Mixer Line Bypass',0
+    Simple mixer control 'Output Mixer Mic Sidetone',0
+    Simple mixer control 'Store DC Offset',0
 
 # Codec I/O to Hardware Mapping
 
