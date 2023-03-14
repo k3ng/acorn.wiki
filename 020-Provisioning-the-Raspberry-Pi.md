@@ -1,4 +1,4 @@
-__(Note: A [script](https://github.com/k3ng/acorn/blob/main/pi/pi.provisioning.script.sh) to automagically provision the Pi is in progress.)
+__ (Note: A [script](https://github.com/k3ng/acorn/blob/main/pi/pi.provisioning.script.sh) to automagically provision the Pi is in progress.)
 
 
 In order to prepare your Raspberry Pi for the Acorn hardware and software, you will need to complete the steps below.
