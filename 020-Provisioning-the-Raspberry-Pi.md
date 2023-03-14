@@ -7,7 +7,7 @@ Note that when file need to be edited, you can use the nano editor with `sudo na
 
 Install the following packages using apt:
 
-    sudo apt install arduino avrdude and avrdude-docs arduino-mk libasound2-dev libfftw3-dev crony
+    sudo apt install arduino avrdude avrdude-docs arduino-mk libasound2-dev libfftw3-dev crony wiringpi
 
 Also install these packages.  Some of these may not be required. (TODO: verify whether these are needed)
 
@@ -16,8 +16,6 @@ Also install these packages.  Some of these may not be required. (TODO: verify w
 Copy required Arduino libraries:
 
     cp -r ~/acorn/avr-hardware/mainunit/required.libraries/* /usr/share/arduino/libraries/
-
-TODO: Does WiringPi need to be installed?
 
 Add this line in /etc/rc.local before exit 0:
 
