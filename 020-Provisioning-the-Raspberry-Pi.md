@@ -13,6 +13,10 @@ Also install these packages.  Some of these may not be required. (TODO: verify w
 
     sudo apt install libpulse-dev libsox-fmt-pulse libpulsedsp lxplug-volumepulse pulse-module-gsettings
 
+Copy required Arduino libraries:
+
+    cp -r ~/acorn/avr-hardware/mainunit/required.libraries/* /usr/share/arduino/libraries/
+
 TODO: Does WiringPi need to be installed?
 
 Add this line in /etc/rc.local before exit 0:
